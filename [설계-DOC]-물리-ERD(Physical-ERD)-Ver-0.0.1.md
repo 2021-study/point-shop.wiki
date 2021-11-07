@@ -1,1 +1,1 @@
-.
+.![physical-model-v 0 0 1](https://user-images.githubusercontent.com/16380977/140636131-72a09544-19a4-4896-837d-4d6173594548.png)
